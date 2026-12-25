@@ -17,7 +17,7 @@ export default function Home() {
           <h1 className="mx-auto mt-4 max-w-[880px] text-balance font-display text-[clamp(1.95rem,5.1vw,3.9rem)] font-extrabold uppercase leading-[0.94] tracking-[-0.025em] text-ink">
             Convenient online flight booking services
           </h1>
-          <div className="relative z-10 mx-auto mt-2 w-[100%] max-w-[880px] animate-float md:mt-4">
+          <div className="relative z-10 mx-auto mt-2 w-[96%] max-w-[880px] animate-float md:mt-4">
             <Image
               src="/img/hero-plane.png"
               alt="Airliner climbing after take-off"
@@ -30,7 +30,7 @@ export default function Home() {
           </div>
         </section>
 
-        <div className="relative z-20 -mt-14 md:-mt-20">
+        <div className="relative z-20 mt-1 md:-mt-20">
           <SearchPanel />
         </div>
 
